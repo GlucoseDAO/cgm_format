@@ -2,12 +2,19 @@
 
 State, not rules: rewritten to the present before a reset (`README.md` here, "Notes files").
 
-**As of 2026-12-01.** 0.14.0 through 0.15.0 are tagged and on GitHub; `dist/` holds all four.
-**Open: the person's PyPI publish** (`uv publish dist/*.whl dist/*.tar.gz`; PyPI is at 0.13.0; `dist/` also holds
-`notes-0.15.0.md`, the release notes, which is not a dist).
-**0.15.0** (2026-11-25, `a268364`, tag `v0.15.0`) carries RM14, RM15 and `--date-order`. Desk #343 answered 1: the
-compatibility rule sizes a release and the lead cuts a minor (now in `LEAD.md`'s grant, `3e26d54`). Its GitHub release carries both dists: the sdist went up 2026-11-27, once kit #649 (forge gate on
-already-pushed lines) shipped in v0.1.282; #644 before it. Kit pin: v0.1.314 (2026-12-01); held releases arrive at the daily Claude batch, around 12:27 CET, and the watchdog says when to `--take`.
+**As of 2026-12-02: the repository is parked (pace hibernate, a maintainer's post 2026-12-01), so no seat here is woken
+and nothing is built until a maintainer's `pace: unset` post.** 0.14.0 through 0.15.0 are tagged and on GitHub; `dist/`
+holds all four. **Open: the person's PyPI publish** (`uv publish dist/*.whl dist/*.tar.gz`; PyPI at 0.13.0 as of
+2026-12-01; `dist/` also holds `notes-0.15.0.md`, the release notes, which is not a dist). Read the pypi watcher
+before reminding them.
+**0.15.0** (2026-11-25, `a268364`, tag `v0.15.0`) carries RM14, RM15 and `--date-order`; both dists on its GitHub
+release. Desk #343 answered 1: the compatibility rule sizes a release and the lead cuts a minor (in `LEAD.md`'s grant).
+Kit pin: v0.1.314 (2026-12-01, `0cb13c2`); held releases arrive at the daily Claude batch (19:57 CET on
+2026-12-01), and the watchdog's `batch` line says when to `move-to-tag --take`. The desk moved to
+`fata-morgana-islands/desk` (the watcher carries what it was told there).
+**Asked of the person 2026-12-01, unanswered:** `AGENTS.md` is a plain 26-byte file in the work tree where git holds the
+symlink to `CLAUDE.md` (status ` T`, since 2026-10-21, likely the NTFS disk); `CLAUDE.md` says `ln -sf CLAUDE.md
+AGENTS.md`. Not touched; their call whether to run it here or leave it to the disk.
 reflect after 2026-12-04: classes/base/BASE.md as of v0.1.287 (a step handed to the person carries its exact action; a wake let go counts itself).
 The tag's build worktree goes under `.worktrees/` by the kit's `bin/wt.sh NAME`, never the scratchpad (base, kit
 #536, from v0.1.236). The grant covers removing it, but the auto-mode classifier refused `git worktree remove`
